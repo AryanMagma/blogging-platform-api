@@ -1,6 +1,5 @@
 # blogging-platform-api
 
-cc: [source-challenge](https://roadmap.sh/projects/blogging-platform-api)
 ## Requirements
 
 For building and running the application you need:
